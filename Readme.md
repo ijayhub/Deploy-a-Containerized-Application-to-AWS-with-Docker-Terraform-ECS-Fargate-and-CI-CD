@@ -120,17 +120,21 @@ Whenever code is pushed to the **main branch**:
 
 This ensures that new code is deployed automatically.
 
-## Live Application
 
-You can view the running application here:
+## Live Demo
+
+The app ran on AWS ECS Fargate behind an Application Load Balancer. To avoid AWS costs, I destroyed the
+infrastructure with `terraform destroy` after testing. The same app is hosted on Render so you can still try it:
 
 https://job-tracker-application-u5kj.onrender.com
 
-The app is hosted on Render for easy access and testing.
+Screenshots of the AWS deployment below and above.
+
+<img src="./app/public/job.gif" alt="job tracker application"/>
 
 
 
 ## Author
 
-Ijay
+Ijeoma Igboagu — [LinkedIn](https://www.linkedin.com/in/ijeoma-igboagu/) · [GitHub](https://github.com/ijayhub)
 
