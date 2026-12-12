@@ -15,7 +15,7 @@ This project shows how to:
 * Push container images to Amazon ECR
 * Provision cloud infrastructure with Terraform
 * Deploy containers using ECS Fargate
-* Automate deployments using GitHub Action.
+  
 
 ## Architecture
 
@@ -107,19 +107,6 @@ terraform init
 terraform plan
 terraform apply -auto-approve
 ```
-
-## CI/CD Pipeline
-
-GitHub Actions automatically deploys the application.
-
-Whenever code is pushed to the **main branch**:
-
-1. The Docker image is built
-2. The image is pushed to Amazon ECR
-3. ECS Fargate updates the running service
-
-This ensures that new code is deployed automatically.
-
 
 ## Live Demo
 
