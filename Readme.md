@@ -120,6 +120,10 @@ Screenshots of the AWS deployment below and above.
 <img src="./app/public/job.gif" alt="job tracker application"/>
 
 
+## Documentation
+A step-by-step guide 
+
+
 
 ## Author
 
