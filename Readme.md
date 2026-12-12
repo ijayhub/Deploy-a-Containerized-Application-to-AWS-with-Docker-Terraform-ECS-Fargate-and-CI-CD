@@ -121,7 +121,7 @@ Screenshots of the AWS deployment below and above.
 
 
 ## Documentation
-A step-by-step guide 
+[A step-by-step guide](https://dev.to/ijay/step-by-step-guide-deploy-a-containerized-app-to-aws-56ne) 
 
 
 
