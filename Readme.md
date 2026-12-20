@@ -125,6 +125,10 @@ Screenshots of the AWS deployment below and above.
 
 
 
+## Related Terraform Guide
+
+[Terraform AWS Tutorial: Create a Private S3 Bucket](https://ijayigboagu.website/articles/terraform-aws-tutorial). This standalone educational lab covers defining an S3 bucket, blocking public access, reviewing the Terraform plan, verifying the settings and cleaning up the resources. It includes account checks, cost warnings and official references; it is separate from this project's deployment configuration.
+
 ## Author
 
 Ijeoma Igboagu — [LinkedIn](https://www.linkedin.com/in/ijeoma-igboagu/) · [GitHub](https://github.com/ijayhub)
